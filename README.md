@@ -20,8 +20,7 @@ This project analyzes the IPL 2022 dataset to extract insights about match outco
 | File | Description |
 |-----|-------------|
 | `ipl_Capstone_Project.ipynb` | Main notebook containing data analysis |
-| `IPL.csv` | IPL dataset used for analysis |
-| `screenshots/` | Folder containing graphs and solved questions |
+| `IPL.csv` | IPL dataset used for analysis | 
 
 ---
 
@@ -33,10 +32,6 @@ This project analyzes the IPL 2022 dataset to extract insights about match outco
 
 <br><br><br>
 
-## Data Cleaning
-*(Screenshot will be added here)*
-
-<br><br><br>
 
 # 📝 Questions Solved
 
