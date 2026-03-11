@@ -50,7 +50,8 @@ This project analyzes the IPL 2022 dataset to extract insights about match outco
 <br><br><br>
 
 ### 3. Toss Winner vs Match Winner
-*(Screenshot will be added here)*
+<img width="776" height="170" alt="image" src="https://github.com/user-attachments/assets/648d212b-e37e-4d93-9723-77cba8841d73" />
+
 
 <br><br><br>
 
